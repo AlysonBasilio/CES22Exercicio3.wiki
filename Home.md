@@ -1,0 +1,2 @@
+O Polimorfismo é um recurso que não pode ser deixado de lado em um projeto OO.
+Com ele, pode-se deixar métodos definidos em uma superclasse sem a preocupação de implementá-los. No exemplo do exercício 2, temos a função calculateArea já na super classe, que calcula a área da forma geométrica, porém para cada forma existe uma fórmula. Então, é melhor implementar esse método apenas nas subclasses, aproveitando a individualidade de cada uma.
